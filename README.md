@@ -1,4 +1,4 @@
-![Software, hardware, IoT e cloud](assets/banner.svg)
+![Software, hardware, IoT e cloud](assets/banner-black.svg)
 
 Programo software e hardware e conecto os dois com IoT: da placa e do sensor até o sistema que a pessoa usa na tela.
 

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" role="img" aria-labelledby="t"><title id="t">Software, hardware, IoT e cloud</title>
 <style>.flow{stroke-dasharray:3 13;animation:f 1.6s linear infinite}@keyframes f{to{stroke-dashoffset:-32}}@media (prefers-reduced-motion:reduce){.flow{animation:none}}</style>
-<rect width="1280" height="400" rx="18" fill="#0c1622"/>
+<rect width="1280" height="400" rx="18" fill="#000000"/>
 <text x="56" y="212" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#eef3f8">Software, hardware, IoT e cloud</text>
 <g fill="none" stroke="#2a405b" stroke-width="3" stroke-linejoin="round"><path d="M1085.3333333333333 342v12l-18 18H960M1102.6666666666667 342v26M1137.3333333333333 342v14l14 14h70M1186 258.6666666666667h22l14-14v-40M1186 293.3333333333333h40"/></g>
-<circle cx="955" cy="372" r="5" fill="#0c1622" stroke="#2a405b" stroke-width="3"/><circle cx="1102.6666666666667" cy="373" r="5" fill="#0c1622" stroke="#2a405b" stroke-width="3"/><circle cx="1226.3333333333333" cy="370" r="5" fill="#0c1622" stroke="#2a405b" stroke-width="3"/><circle cx="1222" cy="199.66666666666669" r="5" fill="#0c1622" stroke="#2a405b" stroke-width="3"/><circle cx="1231" cy="293.3333333333333" r="5" fill="#0c1622" stroke="#2a405b" stroke-width="3"/>
+<circle cx="955" cy="372" r="5" fill="#000000" stroke="#2a405b" stroke-width="3"/><circle cx="1102.6666666666667" cy="373" r="5" fill="#000000" stroke="#2a405b" stroke-width="3"/><circle cx="1226.3333333333333" cy="370" r="5" fill="#000000" stroke="#2a405b" stroke-width="3"/><circle cx="1222" cy="199.66666666666669" r="5" fill="#000000" stroke="#2a405b" stroke-width="3"/><circle cx="1231" cy="293.3333333333333" r="5" fill="#000000" stroke="#2a405b" stroke-width="3"/>
 <rect x="570" y="60" width="368" height="284" rx="12" fill="#111f31" stroke="#2a405b" stroke-width="2"/>
 <path d="M570 100H938" stroke="#2a405b" stroke-width="2"/><text x="596" y="86" font-family="ui-monospace,'Cascadia Code',Consolas,Menlo,monospace" font-size="15" fill="#8fa3b8">firmware/main.cpp</text>
 <text x="596" y="142" xml:space="preserve" font-family="ui-monospace,'Cascadia Code',Consolas,Menlo,monospace" font-size="17"><tspan fill="#7fb2ff">void </tspan><tspan fill="#ffb454">loop</tspan><tspan fill="#eef3f8">() {</tspan></text>
