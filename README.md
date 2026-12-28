@@ -1,4 +1,4 @@
-![I-Belchior: programação de software, hardware e IoT](assets/cover.svg)
+![Ir-Belchior: programação de software, hardware e IoT](assets/cover.svg)
 
 Programo software e hardware e conecto os dois com IoT: da placa e do sensor até o sistema que a pessoa usa na tela.
 
