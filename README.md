@@ -1,4 +1,4 @@
-![Do circuito à nuvem: software, hardware, IoT e cloud](assets/cover.svg)
+![Software, hardware, IoT e cloud](assets/cover.svg)
 
 Programo software e hardware e conecto os dois com IoT: da placa e do sensor até o sistema que a pessoa usa na tela.
 
