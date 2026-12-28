@@ -6,9 +6,11 @@ Programo software e hardware e conecto os dois com IoT: da placa e do sensor at�
 
 | Área | O que envolve | Tecnologias |
 |---|---|---|
-| **Software** | Aplicações web, painéis, APIs e SaaS | JavaScript, HTML, CSS, Git |
-| **Hardware** | Firmware, sensores e sistemas embarcados | ESP32, STM32 |
-| **IoT** | Comunicação entre dispositivos, borda e nuvem | MQTT, Modbus, LoRa |
+| **Software** | Aplicações web, painéis, APIs, SaaS e testes automáticos | JavaScript, TypeScript, React, Vite, Tailwind CSS, HTML, CSS, Node.js, Vitest, Git |
+| **Hardware** | Firmware, sensores, sistemas embarcados e atualização remota (OTA) | ESP32, STM32, C/C++, Arduino, PlatformIO, I²C, SPI, UART |
+| **IoT** | Comunicação entre dispositivos, edge, telemetria e armazenamento sem conexão | MQTT, Modbus, LoRa, BLE, Wi-Fi, HTTP, WebSocket |
+| **Cloud** | Servidores, bancos de dados e publicação | Linux, PostgreSQL, Supabase, GitHub Actions |
+| **Dados** | Análise de sinais, indicadores e manutenção preditiva | Python, SQL, FFT, RMS, OEE |
 
 ### Como trabalho
 
