@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" role="img" aria-labelledby="t"><title id="t">Software, hardware, IoT e cloud</title>
 <style>.flow{stroke-dasharray:3 13;animation:f 1.6s linear infinite}@keyframes f{to{stroke-dashoffset:-32}}@media (prefers-reduced-motion:reduce){.flow{animation:none}}</style>
 <rect width="1280" height="400" rx="18" fill="#0c1622"/>
-<text x="68" y="192" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="48" font-weight="700" fill="#eef3f8">Software, hardware,</text>
-<text x="68" y="252" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="48" font-weight="700" fill="#eef3f8">IoT e cloud</text>
+<text x="56" y="212" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#eef3f8">Software, hardware, IoT e cloud</text>
 <g fill="none" stroke="#2a405b" stroke-width="3" stroke-linejoin="round"><path d="M1085.3333333333333 342v12l-18 18H960M1102.6666666666667 342v26M1137.3333333333333 342v14l14 14h70M1186 258.6666666666667h22l14-14v-40M1186 293.3333333333333h40"/></g>
 <circle cx="955" cy="372" r="5" fill="#0c1622" stroke="#2a405b" stroke-width="3"/><circle cx="1102.6666666666667" cy="373" r="5" fill="#0c1622" stroke="#2a405b" stroke-width="3"/><circle cx="1226.3333333333333" cy="370" r="5" fill="#0c1622" stroke="#2a405b" stroke-width="3"/><circle cx="1222" cy="199.66666666666669" r="5" fill="#0c1622" stroke="#2a405b" stroke-width="3"/><circle cx="1231" cy="293.3333333333333" r="5" fill="#0c1622" stroke="#2a405b" stroke-width="3"/>
 <rect x="570" y="60" width="368" height="284" rx="12" fill="#111f31" stroke="#2a405b" stroke-width="2"/>
